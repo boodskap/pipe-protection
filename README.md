@@ -48,6 +48,10 @@ flowchart LR
 
 The pictures are drawn from the 3D model. The soil, the pipe, the electrode and the cables are not to scale: in the ground they are much further apart. They show the [circuit board](#circuit-board); a hand-wired unit has loose parts instead. Small details on the bought parts are simplified, and yours may look different.
 
+![Top and bottom of the circuit board](docs/images/pcb.png)
+
+![The board with the radio boards on it](docs/images/pcb_assembled.png)
+
 ## How it works
 
 Buried steel rusts where current leaves it into the soil. Cathodic protection pushes a small current the other way, from a rectifier or from blocks of zinc or magnesium. How well that works shows in the voltage between the steel and a copper rod in copper sulphate solution, set in the soil beside it. As a rule of thumb, bare steel without protection reads around −500 to −600 mV. A common mark for protected steel is **−850 mV or more negative**.
@@ -194,9 +198,7 @@ The radio board uses D1 to D5 and D8 to D10, so leave those free.
 
 ## Circuit board
 
-![Top and bottom of the circuit board](docs/images/pcb.png)
-
-![The board with the radio boards on it](docs/images/pcb_assembled.png)
+The pictures of the board are [further up, beside the other pictures of the product](#how-it-fits-together).
 
 The board replaces the wiring above. The radio boards are the same bought ones, and the program does not change. The pictures of the radio boards are simplified.
 
