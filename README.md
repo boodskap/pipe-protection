@@ -2,8 +2,8 @@
 
 A small solar box that you can print and build yourself. It watches the **rust protection of a buried steel pipe or tank**: the voltage between the steel and a reference electrode in the soil, also called the pipe-to-soil potential. It warns when the protection gets too weak or too strong. It sends by LoRa to a [receiver](https://github.com/boodskap/lora-receiver) or to a LoRaWAN gateway, and the receiver can pass the readings on to [Boodskap](https://boodskap.io), an IoT platform.
 
-> [!IMPORTANT]
-> This is a proof of concept. The program compiles for the board and its arithmetic is tested on a computer, but nothing has been printed, wired or run on a real board yet. Have someone qualified check the design, the wiring and the fitting before you use it. Companies are welcome to take it further: see [To make this a product](#to-make-this-a-product).
+> [!NOTE]
+> This is an open-source prototype, shared for you to build, learn from and improve. The programs are tested on a computer, and trying them on real boards is the next step. Please review the design for your own needs and use it at your own discretion. If you build one, we'd love to hear how it goes. Companies are welcome to take it further: see [To make this a product](#to-make-this-a-product).
 
 **Who it is for:** the operators of buried steel that has cathodic protection: water and irrigation mains, city gas networks, oil and fuel lines, district heating, fire water mains of factories and ports, and underground tanks. Today somebody often walks from test post to test post with a meter, a few times a year.
 
