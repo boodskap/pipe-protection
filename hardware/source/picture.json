@@ -1,0 +1,385 @@
+{
+ "model": "model.json",
+ "out": "out",
+ "looks": {
+  "tray": "teal",
+  "shelf": "blue",
+  "panel": "solar_panel",
+  "battery": "lipo",
+  "radio": "pcb_black",
+  "lora": "pcb_black",
+  "board": "pcb",
+  "terminal": "green",
+  "*_plug": "cream",
+  "heat_switch": "cream",
+  "gland": "dark",
+  "cable": "black",
+  "pole": "steel"
+ },
+ "cutaway": {
+  "cut": [
+   "base",
+   "hood",
+   "tray",
+   "shade",
+   "spacers",
+   "wire_sleeve",
+   "shelf",
+   "panel",
+   "gland",
+   "soil"
+  ],
+  "plane": {
+   "axis": "y",
+   "at": 0,
+   "remove": "-"
+  },
+  "view": [
+   0.4,
+   -1,
+   0.2
+  ],
+  "labels": {
+   "panel": [
+    "Solar panel",
+    "charges the battery",
+    "r"
+   ],
+   "hood": [
+    "Printed hood",
+    "sheds rain",
+    "l"
+   ],
+   "terminal": [
+    "Screw terminal",
+    "takes the two wires",
+    "l"
+   ],
+   "board": [
+    "Circuit board",
+    "measures the voltage",
+    "l"
+   ],
+   "lora": [
+    "XIAO + LoRa radio",
+    "sends the value",
+    "r"
+   ],
+   "battery": [
+    "LiPo battery",
+    "under the tray",
+    "r"
+   ],
+   "shelf": [
+    "Shelf",
+    "on a pole or a wall",
+    "r"
+   ],
+   "cable": [
+    "Cable",
+    "two cores",
+    "l"
+   ],
+   "pole": [
+    "Pole",
+    "two cable ties",
+    "r"
+   ],
+   "junction_box": [
+    "Junction box",
+    "the wires can come off here",
+    "r"
+   ],
+   "pipe": [
+    "Buried steel pipe",
+    "its voltage to the soil is read",
+    "r"
+   ],
+   "pipe_joint": [
+    "Wire on the pipe",
+    "fixed by the operator",
+    "r"
+   ],
+   "electrode": [
+    "Reference electrode",
+    "copper sulphate, in wet soil",
+    "l"
+   ]
+  },
+  "scene": [
+   {
+    "name": "soil",
+    "box": [
+     250,
+     190,
+     190
+    ],
+    "at": [
+     0,
+     40,
+     -226
+    ],
+    "look": "soil"
+   },
+   {
+    "name": "junction_box",
+    "box": [
+     46,
+     52,
+     30
+    ],
+    "at": [
+     0,
+     19,
+     -105
+    ],
+    "look": "grey"
+   },
+   {
+    "name": "pipe",
+    "cylinder": [
+     26,
+     264
+    ],
+    "axis": "x",
+    "at": [
+     0,
+     0,
+     -262
+    ],
+    "look": "#3a4148"
+   },
+   {
+    "name": "pipe_joint",
+    "cylinder": [
+     5,
+     8
+    ],
+    "axis": "z",
+    "at": [
+     45,
+     0,
+     -234
+    ],
+    "look": "copper"
+   },
+   {
+    "name": "electrode",
+    "cylinder": [
+     12,
+     46
+    ],
+    "axis": "z",
+    "at": [
+     -62,
+     0,
+     -190
+    ],
+    "look": "pvc"
+   },
+   {
+    "name": "electrode_tip",
+    "cylinder": [
+     12,
+     14
+    ],
+    "axis": "z",
+    "at": [
+     -62,
+     0,
+     -220
+    ],
+    "look": "#2f7fb5"
+   },
+   {
+    "name": "w1",
+    "cylinder": [
+     2,
+     37
+    ],
+    "axis": "z",
+    "at": [
+     14,
+     0,
+     -138.5
+    ],
+    "look": "red"
+   },
+   {
+    "name": "w1b",
+    "cylinder": [
+     2,
+     33
+    ],
+    "axis": "x",
+    "at": [
+     29.5,
+     0,
+     -157
+    ],
+    "look": "red"
+   },
+   {
+    "name": "w1c",
+    "cylinder": [
+     2,
+     75
+    ],
+    "axis": "z",
+    "at": [
+     45,
+     0,
+     -193.5
+    ],
+    "look": "red"
+   },
+   {
+    "name": "w2",
+    "cylinder": [
+     2,
+     37
+    ],
+    "axis": "z",
+    "at": [
+     -14,
+     0,
+     -138.5
+    ],
+    "look": "#2f6fb5"
+   },
+   {
+    "name": "w2b",
+    "cylinder": [
+     2,
+     50
+    ],
+    "axis": "x",
+    "at": [
+     -38,
+     0,
+     -157
+    ],
+    "look": "#2f6fb5"
+   },
+   {
+    "name": "w2c",
+    "cylinder": [
+     2,
+     12
+    ],
+    "axis": "z",
+    "at": [
+     -62,
+     0,
+     -162
+    ],
+    "look": "#2f6fb5"
+   }
+  ]
+ },
+ "exploded": {
+  "hide": [
+   "pole"
+  ],
+  "view": [
+   0.6,
+   -1,
+   0.5
+  ],
+  "rows": [
+   "panel",
+   "shade",
+   [
+    "spacers",
+    "wire_sleeve"
+   ],
+   "hood",
+   [
+    "radio",
+    "lora"
+   ],
+   [
+    "battery_plug",
+    "solar_plug",
+    "heat_plug",
+    "terminal"
+   ],
+   "board",
+   "tray",
+   [
+    "battery",
+    "heat_switch"
+   ],
+   "base",
+   "shelf",
+   "gland",
+   "cable"
+  ],
+  "labels": {
+   "panel": [
+    "Solar panel",
+    "5 V, 60 mA, 68 × 37 mm"
+   ],
+   "shade": [
+    "Sunshade",
+    "printed"
+   ],
+   "spacers": [
+    "Spacers, wire sleeve",
+    "printed, air gap for cooling"
+   ],
+   "hood": [
+    "Hood",
+    "printed"
+   ],
+   "radio": [
+    "XIAO nRF52840",
+    "runs the program",
+    "r"
+   ],
+   "lora": [
+    "LoRa radio",
+    "Wio-SX1262, same kit",
+    "l"
+   ],
+   "terminal": [
+    "Screw terminal",
+    "2 ways, 5 mm apart",
+    "l"
+   ],
+   "board": [
+    "Circuit board",
+    "hardware/pcb",
+    "r"
+   ],
+   "tray": [
+    "Tray",
+    "printed"
+   ],
+   "battery": [
+    "LiPo battery",
+    "500 mAh, protected"
+   ],
+   "heat_switch": [
+    "Heat switch",
+    "KSD9700, 40 °C, N/C"
+   ],
+   "base": [
+    "Base",
+    "printed"
+   ],
+   "shelf": [
+    "Shelf",
+    "printed"
+   ],
+   "gland": [
+    "Cable gland",
+    "PG9, with its nut"
+   ],
+   "cable": [
+    "Cable tail",
+    "2 cores, 1 m"
+   ]
+  }
+ }
+}
